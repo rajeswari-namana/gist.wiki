@@ -44,3 +44,5 @@ But setTimeout does not pause the execution of the code. It only schedules somet
 * Say "Hello again!"
 * Do nothing for two seconds.
 * Say "Goodbye!"
+
+[Reference](https://www.pluralsight.com/guides/introduction-to-asynchronous-javascript)
