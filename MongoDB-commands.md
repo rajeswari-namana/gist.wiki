@@ -4,3 +4,7 @@
 <p> mongod </p>
 <p> mongo </p>
 <p> show dbs </p>
+
+----------------------------------------------
+<p> use database_name</p>
+<p> show collections </p>
