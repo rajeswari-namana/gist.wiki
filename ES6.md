@@ -11,5 +11,6 @@
 
 [const](https://www.w3schools.com/js/js_const.asp)
 
-
+### arrow function:
+[link](https://www.w3schools.com/js/js_es6.asp)
 
