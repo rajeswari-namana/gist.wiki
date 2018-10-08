@@ -16,3 +16,19 @@ But if there are a lot of fields to initialize its better to use a constructor a
 
 constructors initialize the objects that you are creating.
 
+we can call one constructor from another constructor. eg: if an empty constructor is called we want to actually call the constructor with all the parameters and we want to issue some default values to these fields. To do that also we use 'this' keyword passed in with some default values. but this should be the very first line to be executed.
+
+It is better to use this.number=number inside constructor rather than using setter.
+
+General rule don't call setters or any other methods inside constructors other than other constructors because if you call other methods object initialization might not have been completed etc.
+
+By using this we can also call a constructor which some parameters initialized and and some of them are default. eg pic in whatsapp. This reduces duplication of code.
+
+
+
+
+
+ 
+
+ 
+
