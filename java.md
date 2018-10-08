@@ -1,0 +1,1 @@
+fields inside classes should have access modifiers
