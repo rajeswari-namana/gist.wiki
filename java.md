@@ -24,7 +24,9 @@ General rule don't call setters or any other methods inside constructors other t
 
 By using this we can also call a constructor which some parameters initialized and and some of them are default. eg pic in whatsapp. This reduces duplication of code.
 
+Inheritance:
 
+uses extends keyword.
 
 
 
