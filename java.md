@@ -28,6 +28,12 @@ Inheritance:
 
 uses extends keyword.
 
+Parsing String: converting string
+
+String num="2018";
+
+int x=Integer.parseInt(num); // Integer is a wrapper class for primitive data type int. it contains static method called parseInt which conerts string into into.
+
 
 
  
